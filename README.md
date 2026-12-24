@@ -2,9 +2,7 @@
 
 **QuantCode Automata (QCA)** is an AI agent by Lime Fintech that turns quantitative finance research papers into tested, documented, runnable Python code and reports how closely the results match.
 
-```text
-paper → code and tests → experiments → comparison with the paper → verdict and report
-```
+**How it works:** paper → code and tests → experiments → comparison with the paper → verdict and report
 
 ### Start here
 
